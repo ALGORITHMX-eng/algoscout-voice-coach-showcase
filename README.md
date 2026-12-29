@@ -318,7 +318,7 @@ That is the loop: **interview produces evidence → evidence becomes summary sta
 | `GET` | `/health` | Pings Groq (single token) and Supabase; returns `ok` or `degraded`, with `rate_limited` surfaced separately |
 | `GET` | `/usage/today` | Aggregates per-feature token usage for the current UTC day |
 
-**Observability.** Every model call asynchronously logs feature, model and estimated token counts to `api_usage`; errors and health transitions go to `monitor_logs`; chat turns are persisted to `coach_conversations`. The health check distinguishes a Groq 429 from a hard failure, so rate limiting is diagnosable rather than a generic outage.
+**Observability.** The prose calls (chat, greeting, emotional, interview turn, feedback) asynchronously log feature, model and estimated token counts to `api_usage`; the 8B classification and scoring calls are deliberately not metered, so per-feature costs stay readable. Chat turns are persisted to `coach_conversations`, and errors plus health transitions go to `monitor_logs`. The health check distinguishes a Groq 429 from a hard failure, so rate limiting is diagnosable rather than a generic outage.
 
 **Out of scope for this document.** The same process also hosts an auto-apply dispatcher that drives browser automation on Modal. It is a separate feature with its own graph and is intentionally not described here.
 
