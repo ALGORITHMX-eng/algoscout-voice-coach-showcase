@@ -6,7 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph-1C3C3C)
 ![Groq](https://img.shields.io/badge/Groq-8B%20%2B%2070B-F55036)
-![Deepgram](https://img.shields.io/badge/Deepgram-Aura%20TTS-13EF93)
+![Deepgram](https://img.shields.io/badge/Deepgram-Aura%20TTS-E042FF)
 ![Supabase](https://img.shields.io/badge/Supabase-Postgres-3FCF8E?logo=supabase&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
