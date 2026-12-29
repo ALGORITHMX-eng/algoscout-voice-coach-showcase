@@ -168,10 +168,10 @@ flowchart TD
     C --> D["4 router"]
 
     D -->|greeting| G1["5 greeting_responder"] --> E1(["END"])
-    D -->|emotional| G2["6 emotional_responder"] --> E2(["END"])
-    D -->|off_topic| G3["7 off_topic_rejector"] --> E3(["END"])
-    D -->|profile_update| P1["8 profile_update_detector"] --> P2["9 profile_update_responder"] --> E4(["END"])
-    D -->|career| C1["10 career_reasoning"] --> C2["11 resume_grounder"] --> C3["12 apply_tooling"] --> C4["13 consistency_checker"] --> C5["14 responder"] --> E5(["END"])
+    D -->|off_topic| G3["6 off_topic_rejector"] --> E3(["END"])
+    D -->|profile_update| P1["7 profile_update_detector"] --> P2["8 profile_update_responder"] --> E4(["END"])
+    D -->|career| C1["9 career_reasoning"] --> C2["10 resume_grounder"] --> C3["11 apply_tooling"] --> C4["12 consistency_checker"] --> C5["13 responder"] --> E5(["END"])
+    D -->|emotional| G2["14 emotional_responder"] --> E2(["END"])
 ```
 
 ### Node by node
@@ -198,10 +198,10 @@ flowchart TD
 | Route | Nodes executed | Output |
 |---|---|---|
 | `greeting` | 1 → 5 | Short greeting, no data |
-| `emotional` | 1 → 6 | 1–2 sentence acknowledgment, grounded in real data |
-| `off_topic` | 1 → 7 | Fixed refusal, no model call |
-| `profile_update` | 1 → 8 → 9 | Confirmation + an `action` event carrying the proposed change |
-| `career` | 1 → 10 → 11 → 12 → 13 | Full grounded answer, streamed |
+| `off_topic` | 1 → 6 | Fixed refusal, no model call |
+| `profile_update` | 1 → 7 → 8 | Confirmation + an `action` event carrying the proposed change |
+| `career` | 1 → 9 → 10 → 11 → 12 → 13 | Full grounded answer, streamed |
+| `emotional` | 1 → 14 | 1–2 sentence acknowledgment, grounded in real data |
 
 ### Chat state contract
 
